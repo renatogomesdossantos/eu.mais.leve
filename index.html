@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EU + LEVE - Emagreça Rápido e de Forma Natural</title>
+    
+<script src="https://cdn.tailwindcss.com"></script>
+    
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-orange': '#f97316', // Um laranja vibrante para CTAs
+                        'primary-green': '#10b981', // Um verde para saúde/natural
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Estilização para o botão CTA flutuante */
+        .cta-fixed {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 50;
+            box-shadow: 0 -4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        /* Efeito de zoom no hover para os kits */
+        .kit-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+    <!-- CTA Fixo para Mobile -->
+<div class="cta-fixed bg-white p-3 md:hidden">
+        <a href="#kits" class="w-full block text-center py-3 px-6 bg-primary-orange text-white font-bold rounded-full text-lg shadow-xl hover:bg-orange-700 transition duration-300 transform hover:scale-105">
+            EU QUERO EMAGRECER RÁPIDO!
+        </a>
+    </div>
+
+    <!-- Cabeçalho Principal e Hero -->
+<header class="bg-white pb-12 shadow-lg">
+        <!-- Barra de Urgência -->
+        <div class="bg-red-600 text-white text-center p-3 font-semibold text-sm sm:text-base">
+            🔥 ÚLTIMAS UNIDADES EM ESTOQUE! Aproveite o Desconto de Lançamento!
+        </div>
+
+        <div class="container mx-auto px-4 pt-10">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <!-- Conteúdo de Vendas -->
+<div class="md:w-1/2 text-center md:text-left mb-8 md:mb-0">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-primary-orange leading-tight mb-4">
+                        EU + LEVE: A Revolução Sublingual Para <span class="text-gray-900">Emagrecer de Forma Rápida</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-6">
+                        O spray inovador que age na raiz da gordura, acelerando seu metabolismo e reduzindo drasticamente a compulsão por doces e comidas.
+                    </p>
+                    
+                    <!-- Destaques -->
+<div class="flex flex-wrap justify-center md:justify-start gap-4 mb-8">
+                        <div class="flex items-center text-primary-green font-semibold bg-green-100 p-2 rounded-lg shadow-md">
+                            <svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            100% Natural
+                        </div>
+                        <div class="flex items-center text-primary-green font-semibold bg-green-100 p-2 rounded-lg shadow-md">
+                            <svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            Acelera o Metabolismo
+                        </div>
+                        <div class="flex items-center text-primary-green font-semibold bg-green-100 p-2 rounded-lg shadow-md">
+                            <svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            Fórmula Exclusiva
+                        </div>
+                    </div>
+
+                    <!-- CTA Principal -->
+<a href="#kits" class="inline-block py-4 px-12 bg-primary-orange text-white font-black uppercase rounded-full text-2xl shadow-2xl transition duration-300 transform hover:scale-105 hover:bg-orange-700">
+                        Eu quero emagrecer rápido!
+                    </a>
+                </div>
+
+                <!-- Imagem do Produto -->
+<div class="md:w-1/3 flex justify-center">
+                    <img 
+                        src="https://eumaisleve.com.br/wp-content/uploads/2025/04/pote-01-1.webp" 
+                        alt="[Imagem de um frasco único do produto EU + LEVE]" 
+                        class="w-64 md:w-full max-w-sm rounded-xl shadow-2xl"
+                        onerror="this.onerror=null;this.src='https://placehold.co/400x500/f97316/ffffff?text=Produto+EU+LEVE'"
+                    >
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção de Benefícios -->
+<section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-4">
+                Seu corpo mais bonito começa com uma borrifada!
+            </h2>
+            <p class="text-center text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
+                EU + LEVE não é apenas mais um suplemento, é a tecnologia sublingual que garante resultados 96% mais eficazes do que cápsulas comuns.
+            </p>
+
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <!-- Imagem do Produto com Efeito -->
+<div class="md:w-1/3 flex justify-center">
+                    <div class="relative p-8 bg-white rounded-full shadow-2xl">
+                        
+<img 
+                            src="https://eumaisleve.com.br/wp-content/uploads/2025/04/pote-01-1.webp" 
+                            alt="[Imagem do frasco do produto dentro de um círculo com folhas]" 
+                            class="w-56 h-auto transition duration-500 transform hover:rotate-3"
+                            onerror="this.onerror=null;this.src='https://placehold.co/300x300/10b981/ffffff?text=Frasco+Produto'"
+                        >
+                        <div class="absolute inset-0 border-8 border-primary-green opacity-30 rounded-full animate-pulse"></div>
+                    </div>
+                </div>
+
+                <!-- Lista de Benefícios -->
+<div class="md:w-2/3">
+                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-lg text-gray-700">
+                        <li class="flex items-start p-3 bg-white rounded-xl shadow-md">
+                            <svg class="w-6 h-6 mr-3 text-primary-orange flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="font-semibold">Acelera o metabolismo</span>, transformando gordura em energia.
+                        </li>
+                        <li class="flex items-start p-3 bg-white rounded-xl shadow-md">
+                            <svg class="w-6 h-6 mr-3 text-primary-orange flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="font-semibold">Reduz compulsão</span> por comida e doce.
+                        </li>
+                        <li class="flex items-start p-3 bg-white rounded-xl shadow-md">
+                            <svg class="w-6 h-6 mr-3 text-primary-orange flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="font-semibold">Elimina inchaço</span> e retenção de líquidos.
+                        </li>
+                        <li class="flex items-start p-3 bg-white rounded-xl shadow-md">
+                            <svg class="w-6 h-6 mr-3 text-primary-orange flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="font-semibold">Queima gordura localizada</span> de forma contínua.
+                        </li>
+                        <li class="flex items-start p-3 bg-white rounded-xl shadow-md">
+                            <svg class="w-6 h-6 mr-3 text-primary-orange flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="font-semibold">Controla o apetite</span> e promove saciedade.
+                        </li>
+                        <li class="flex items-start p-3 bg-white rounded-xl shadow-md">
+                            <svg class="w-6 h-6 mr-3 text-primary-orange flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="font-semibold">Melhora o humor</span> e o bem-estar geral.
+                        </li>
+                        <li class="flex items-start p-3 bg-white rounded-xl shadow-md">
+                            <svg class="w-6 h-6 mr-3 text-primary-orange flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="font-semibold">Fórmula patenteada</span> com absorção sublingual.
+                        </li>
+                        <li class="flex items-start p-3 bg-white rounded-xl shadow-md">
+                            <svg class="w-6 h-6 mr-3 text-primary-orange flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="font-semibold">Rejuvenescimento</span> e saúde da pele.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Ingredientes -->
+<section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-4">
+                A Fórmula Inovadora que Garante Resultados Reais
+            </h2>
+            <p class="text-center text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
+                EU + LEVE combina os 3 ingredientes mais poderosos e cientificamente comprovados para a perda de peso:
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Ingrediente 1 -->
+<div class="bg-primary-orange/10 p-6 rounded-2xl shadow-xl border-t-4 border-primary-orange transition duration-300 hover:shadow-2xl">
+                    <div class="flex items-center mb-4">
+                        
+<svg class="w-10 h-10 text-primary-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <h3 class="ml-4 text-2xl font-bold text-gray-900">Picolinato de Cromo</h3>
+                    </div>
+                    <p class="text-gray-700">Mineral essencial que potencializa a ação da insulina, regulando os níveis de glicose no sangue e diminuindo a vontade incontrolável de comer doces.</p>
+                </div>
+
+                <!-- Ingrediente 2 -->
+<div class="bg-primary-green/10 p-6 rounded-2xl shadow-xl border-t-4 border-primary-green transition duration-300 hover:shadow-2xl">
+                    <div class="flex items-center mb-4">
+                        
+<svg class="w-10 h-10 text-primary-green" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8v8m-4-4h4m-4 0l-4 4m0-4l4-4"></path></svg>
+                        <h3 class="ml-4 text-2xl font-bold text-gray-900">Spirulina</h3>
+                    </div>
+                    <p class="text-gray-700">Superalimento rico em proteínas e nutrientes que promove saciedade prolongada, desintoxica o organismo e melhora a saúde intestinal, combatendo o inchaço.</p>
+                </div>
+
+                <!-- Ingrediente 3 -->
+<div class="bg-red-400/10 p-6 rounded-2xl shadow-xl border-t-4 border-red-500 transition duration-300 hover:shadow-2xl">
+                    <div class="flex items-center mb-4">
+                        
+<svg class="w-10 h-10 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c1.812-1.812 3.253-1.05 4.095 0 1.096 1.337 2.08 3 2.08 3"></path></svg>
+                        <h3 class="ml-4 text-2xl font-bold text-gray-900">Laranja Moro</h3>
+                    </div>
+                    <p class="text-gray-700">Composto ativo que atua diretamente na redução da gordura abdominal, auxiliando na modulação do metabolismo dos lipídios e na redução de medidas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Absorção Sublingual -->
+<section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-4">
+                Mais eficaz e com rápida absorção
+            </h2>
+            <p class="text-center text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
+                A tecnologia sublingual do EU + LEVE permite que os nutrientes cheguem diretamente à corrente sanguínea, garantindo máxima biodisponibilidade.
+            </p>
+
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <!-- Imagem de Aplicação -->
+<div class="md:w-1/2 flex justify-center">
+                    <img 
+                        src="https://eumaisleve.com.br/wp-content/uploads/2025/04/aplicacao-1-768x745.webp" 
+                        alt="[Imagem de uma pessoa aplicando o spray sublingual EU + LEVE]" 
+                        class="w-full max-w-md rounded-2xl shadow-2xl transition duration-500 hover:opacity-90"
+                        onerror="this.onerror=null;this.src='https://placehold.co/768x745/f97316/ffffff?text=Aplicação+Sublingual'"
+                    >
+                </div>
+                
+                <!-- Benefício da Absorção -->
+<div class="md:w-1/2 text-center md:text-left">
+                    <p class="text-2xl text-gray-700 mb-6">
+                        Ao contrário das cápsulas que precisam ser digeridas (e perdem até 50% da sua eficácia), o EU + LEVE é absorvido pelas mucosas da boca.
+                    </p>
+                    <div class="bg-primary-green text-white p-6 rounded-xl shadow-lg mb-8 inline-block">
+                        <p class="text-5xl font-extrabold mb-2">96%</p>
+                        <p class="text-xl font-semibold">de eficácia comprovada, sem desperdício de ativos.</p>
+                    </div>
+
+                    <!-- CTA Secundário -->
+<a href="#kits" class="inline-block py-4 px-12 bg-primary-orange text-white font-black uppercase rounded-full text-xl shadow-2xl transition duration-300 transform hover:scale-105 hover:bg-orange-700 animate-bounce">
+                        Eu quero emagrecer rápido!
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Kits de Compra (com links atualizados) -->
+<section id="kits" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-4">
+                Escolha o Seu Kit e Comece a Emagrecer Hoje!
+            </h2>
+            <p class="text-center text-xl text-gray-600 mb-12 max-w-4xl mx-auto">
+                Quanto mais frascos você leva, maior o seu desconto. Todos os kits têm <span class="text-primary-orange font-bold">Frete Grátis</span> e podem ser parcelados em até 12x.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Kit 1 -->
+<div class="kit-card bg-gray-100 p-6 rounded-2xl text-center shadow-lg transition duration-300">
+                    <span class="text-xs uppercase font-bold text-gray-500 block mb-2">Tratamento Básico</span>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Kit 1 EU + LEVE</h3>
+                    <img src="https://eumaisleve.com.br/wp-content/uploads/2025/04/1-pote-5-323x1024.webp" alt="[Imagem do Kit com 1 frasco EU + LEVE]" class="mx-auto h-48 object-contain mb-4" onerror="this.onerror=null;this.src='https://placehold.co/150x250/cccccc/333333?text=Kit+1'">
+                    <p class="text-lg line-through text-red-500">De R$ 197,00</p>
+                    <p class="text-3xl font-extrabold text-primary-orange mb-2">R$ 147,00</p>
+                    <p class="text-sm text-gray-600 mb-4">ou 12x de R$ 14,70</p>
+                    <a href="https://entrega.logzz.com.br/pay/memmgxyzv/eu-leve-utimo-caso-1" target="_blank" class="w-full inline-block py-3 bg-primary-orange text-white font-bold rounded-full shadow-lg hover:bg-orange-700 transition duration-300">EU QUERO</a>
+                    <p class="mt-2 text-sm text-primary-green font-semibold">Frete Grátis</p>
+                </div>
+
+                <!-- Kit 3 (MAIS VENDIDO) -->
+<div class="kit-card bg-primary-green p-6 rounded-2xl text-center shadow-2xl ring-4 ring-primary-orange transition duration-300 transform scale-105">
+                    <span class="text-xs uppercase font-black text-white bg-red-600 px-3 py-1 rounded-full block mb-2">MAIS VENDIDO!</span>
+                    <h3 class="text-3xl font-bold text-white mb-4">Kit 3 EU + LEVE</h3>
+                    <img src="https://eumaisleve.com.br/wp-content/uploads/2025/04/3-potes-2-210x300.webp" alt="[Imagem do Kit com 3 frascos EU + LEVE]" class="mx-auto h-48 object-contain mb-4" onerror="this.onerror=null;this.src='https://placehold.co/150x250/00b981/ffffff?text=Kit+3'">
+                    <p class="text-lg line-through text-white/70">De R$ 591,00</p>
+                    <p class="text-4xl font-extrabold text-yellow-300 mb-2">R$ 297,00</p>
+                    <p class="text-sm text-white mb-4">ou 12x de R$ 29,70</p>
+                    <a href="https://entrega.logzz.com.br/pay/memmgxyzv/euleve-principal-3" target="_blank" class="w-full inline-block py-4 bg-primary-orange text-white font-black uppercase rounded-full text-lg shadow-2xl hover:bg-orange-700 transition duration-300 transform hover:scale-105">EU QUERO</a>
+                    <p class="mt-2 text-sm text-white font-bold">Frete Grátis</p>
+                </div>
+
+                <!-- Kit 5 -->
+<div class="kit-card bg-gray-100 p-6 rounded-2xl text-center shadow-lg transition duration-300">
+                    <span class="text-xs uppercase font-bold text-gray-500 block mb-2">Tratamento Avançado</span>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Kit 5 EU + LEVE</h3>
+                    <img src="https://eumaisleve.com.br/wp-content/uploads/2025/04/5-potes-2-242x300.webp" alt="[Imagem do Kit com 5 frascos EU + LEVE]" class="mx-auto h-48 object-contain mb-4" onerror="this.onerror=null;this.src='https://placehold.co/150x250/cccccc/333333?text=Kit+5'">
+                    <p class="text-lg line-through text-red-500">De R$ 985,00</p>
+                    <p class="text-3xl font-extrabold text-primary-orange mb-2">R$ 397,00</p>
+                    <p class="text-sm text-gray-600 mb-4">ou 12x de R$ 39,70</p>
+                    <a href="https://entrega.logzz.com.br/pay/memmgxyzv/euleve-pricipal-5" target="_blank" class="w-full inline-block py-3 bg-primary-orange text-white font-bold rounded-full shadow-lg hover:bg-orange-700 transition duration-300">EU QUERO</a>
+                    <p class="mt-2 text-sm text-primary-green font-semibold">Frete Grátis</p>
+                </div>
+
+                <!-- Kit 12 -->
+<div class="kit-card bg-gray-100 p-6 rounded-2xl text-center shadow-lg transition duration-300">
+                    <span class="text-xs uppercase font-bold text-gray-500 block mb-2">Máxima Economia</span>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Kit 12 EU + LEVE</h3>
+                    <img src="https://eumaisleve.com.br/wp-content/uploads/2025/04/12-potes-2-283x300.webp" alt="[Imagem do Kit com 12 frascos EU + LEVE]" class="mx-auto h-48 object-contain mb-4" onerror="this.onerror=null;this.src='https://placehold.co/150x250/cccccc/333333?text=Kit+12'">
+                    <p class="text-lg line-through text-red-500">De R$ 2364,00</p>
+                    <p class="text-3xl font-extrabold text-primary-orange mb-2">R$ 697,00</p>
+                    <p class="text-sm text-gray-600 mb-4">ou 12x de R$ 69,70</p>
+                    <a href="https://entrega.logzz.com.br/pay/memmgxyzv/euleve-principal-12" target="_blank" class="w-full inline-block py-3 bg-primary-orange text-white font-bold rounded-full shadow-lg hover:bg-orange-700 transition duration-300">EU QUERO</a>
+                    <p class="mt-2 text-sm text-primary-green font-semibold">Frete Grátis</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Garantia -->
+<section class="py-16 bg-primary-green/5">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <!-- Texto da Garantia -->
+<div class="md:w-1/2 text-center md:text-left">
+                    <h2 class="text-4xl font-extrabold text-gray-900 mb-4">
+                        Garantia de 90 dias ou seu dinheiro de volta!
+                    </h2>
+                    <p class="text-xl text-gray-700 mb-8">
+                        Temos tanta confiança na eficácia do EU + LEVE que garantimos: se em até 90 dias de uso correto você não notar resultados satisfatórios, basta nos enviar um e-mail e devolveremos 100% do seu investimento.
+                    </p>
+
+                    <!-- CTA Final -->
+<a href="#kits" class="inline-block py-4 px-12 bg-primary-orange text-white font-black uppercase rounded-full text-xl shadow-2xl transition duration-300 transform hover:scale-105 hover:bg-orange-700">
+                        Eu quero emagrecer rápido!
+                    </a>
+                </div>
+
+                <!-- Imagem do Selo de Garantia -->
+<div class="md:w-1/2 flex justify-center">
+                    <img 
+                        src="https://eumaisleve.com.br/wp-content/uploads/2025/04/garantia-3-768x629.webp" 
+                        alt="[Selo de garantia de 90 dias circular]" 
+                        class="w-64 h-auto md:w-80 rounded-full shadow-2xl"
+                        onerror="this.onerror=null;this.src='https://placehold.co/400x400/000000/ffffff?text=Selo+90+Dias'"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Perguntas Frequentes (FAQ) -->
+<section class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-10">
+                Perguntas Frequentes
+            </h2>
+            
+            <div id="faq-accordion" class="space-y-4">
+                
+
+                <!-- Pergunta 1 -->
+<div class="border border-gray-200 rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-5 bg-gray-50 text-left font-semibold text-lg text-gray-900 transition duration-300 hover:bg-gray-100">
+                        Tem contraindicações?
+                        <span class="faq-icon text-primary-orange text-2xl">+</span>
+                    </button>
+                    <div class="faq-content p-5 text-gray-700 hidden bg-white">
+                        <p>Não, o EU + Leve tem fórmula 100% natural e não possui contraindicações e não apresenta efeitos colaterais.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 2 -->
+<div class="border border-gray-200 rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-5 bg-gray-50 text-left font-semibold text-lg text-gray-900 transition duration-300 hover:bg-gray-100">
+                        Como devo usar?
+                        <span class="faq-icon text-primary-orange text-2xl">+</span>
+                    </button>
+                    <div class="faq-content p-5 text-gray-700 hidden bg-white">
+                        <p>Ingerir 1 hora antes do almoço.</p>
+                    </div>
+                </div>
+                
+                <!-- Pergunta 3 -->
+<div class="border border-gray-200 rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-5 bg-gray-50 text-left font-semibold text-lg text-gray-900 transition duration-300 hover:bg-gray-100">
+                        Quantos ML possui em cada frasco?
+                        <span class="faq-icon text-primary-orange text-2xl">+</span>
+                    </button>
+                    <div class="faq-content p-5 text-gray-700 hidden bg-white">
+                        <p>30 ML.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 4 -->
+<div class="border border-gray-200 rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-5 bg-gray-50 text-left font-semibold text-lg text-gray-900 transition duration-300 hover:bg-gray-100">
+                        Em quanto tempo vou ter resultados?
+                        <span class="faq-icon text-primary-orange text-2xl">+</span>
+                    </button>
+                    <div class="faq-content p-5 text-gray-700 hidden bg-white">
+                        <p>O resultado varia de pessoa pra pessoa, mas tomando conforme indicação em pouco tempo verá as medidas diminuírem.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 5 -->
+<div class="border border-gray-200 rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-5 bg-gray-50 text-left font-semibold text-lg text-gray-900 transition duration-300 hover:bg-gray-100">
+                        Quanto tempo demora para entregar?
+                        <span class="faq-icon text-primary-orange text-2xl">+</span>
+                    </button>
+                    <div class="faq-content p-5 text-gray-700 hidden bg-white">
+                        <p>Região Sul, Sudeste, Centro-Oeste em até 6 dias úteis, demais regiões em até 10 dias úteis.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 6 -->
+<div class="border border-gray-200 rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-5 bg-gray-50 text-left font-semibold text-lg text-gray-900 transition duration-300 hover:bg-gray-100">
+                        Quais as formas de pagamento?
+                        <span class="faq-icon text-primary-orange text-2xl">+</span>
+                    </button>
+                    <div class="faq-content p-5 text-gray-700 hidden bg-white">
+                        <p>Pagamento pode ser feito em até 12 vezes pelo cartão de crédito, Pix ou Boleto a vista.</p>
+                    </div>
+                </div>
+                
+                <!-- Pergunta 7 -->
+<div class="border border-gray-200 rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-5 bg-gray-50 text-left font-semibold text-lg text-gray-900 transition duration-300 hover:bg-gray-100">
+                        Tem garantia?
+                        <span class="faq-icon text-primary-orange text-2xl">+</span>
+                    </button>
+                    <div class="faq-content p-5 text-gray-700 hidden bg-white">
+                        <p>Garantia de 90 dias.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 8 -->
+<div class="border border-gray-200 rounded-xl shadow-md overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-5 bg-gray-50 text-left font-semibold text-lg text-gray-900 transition duration-300 hover:bg-gray-100">
+                        O site é seguro?
+                        <span class="faq-icon text-primary-orange text-2xl">+</span>
+                    </button>
+                    <div class="faq-content p-5 text-gray-700 hidden bg-white">
+                        <p>O site é criptografado de ponta a ponta e usamos gateway de pagamento próprio, seus dados ficam mais seguros.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Checkout/Instrução de Compra -->
+<section class="py-16 bg-gray-100" id="checkout">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-10">
+                Veja como é fácil e seguro comprar o EU + LEVE
+            </h2>
+            
+            <!-- GIF da Instrução de Compra AUMENTADO -->
+<div class="flex justify-center bg-white rounded-3xl shadow-2xl p-8">
+                <img 
+                    src="https://eumaisleve.com.br/wp-content/uploads/2025/04/Como-Comprar-Checkout_2-1.gif" 
+                    alt="[GIF animado ilustrando a facilidade de compra no checkout]" 
+                    class="w-full max-w-lg h-auto object-contain rounded-xl shadow-lg" 
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x800/000000/ffffff?text=Instrução+Compra+GIF'"
+                >
+            </div>
+            
+            <!-- Texto de Pagamento na Entrega ATUALIZADO -->
+            <p class="text-center text-xl text-gray-700 mt-8 font-semibold">
+                Estamos fazendo uma <span class="text-primary-orange font-bold">oferta especial de pagamento somente na entrega</span>.
+                Por isso, o ambiente de pagamento será outro, mas não se preocupe: ele é 100% seguro!
+                Você precisará apenas preencher suas informações e agendar o produto.
+                <span class="text-primary-green font-bold block mt-2">O pagamento será feito somente na entrega do seu EU + LEVE!</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+<footer class="bg-gray-900 text-gray-300 py-10">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center md:items-start border-b border-gray-700 pb-6 mb-6">
+                <!-- Pagamentos -->
+<div class="text-center md:text-left mb-6 md:mb-0">
+                    <h4 class="text-xl font-bold text-white mb-3">Formas de Pagamento Seguras</h4>
+                    <img 
+                        src="https://eumaisleve.com.br/wp-content/uploads/2025/04/pagamento.png" 
+                        alt="[Ícones de formas de pagamento: PIX, Mastercard, VISA, BOLETO]" 
+                        class="w-64 h-auto mx-auto md:mx-0"
+                        onerror="this.onerror=null;this.src='https://placehold.co/300x50/374151/ffffff?text=Icones+Pagamento'"
+                    >
+                </div>
+
+                <!-- Links Úteis -->
+<div class="flex flex-col space-y-2 text-center md:text-left mb-6 md:mb-0">
+                    <h4 class="text-xl font-bold text-white mb-1">Links Úteis</h4>
+                    <a href="#" class="hover:text-primary-orange transition duration-200">Política de Privacidade</a>
+                    <a href="#" class="hover:text-primary-orange transition duration-200">Termos de Uso</a>
+                    <a href="#faq-accordion" class="hover:text-primary-orange transition duration-200">FAQ</a>
+                </div>
+
+                <!-- Atendimento -->
+<div class="text-center md:text-left">
+                    <h4 class="text-xl font-bold text-white mb-3">Atendimento ao Cliente</h4>
+                    <p>E-mail: contato@eumaisleve.com.br</p>
+                    <p>Segunda à Sexta, das 9h às 17h</p>
+                </div>
+            </div>
+
+            <!-- Disclaimer e Copyright -->
+<div class="text-center text-xs text-gray-500 space-y-3">
+                <p>&copy; 2025 EU + LEVE. Todos os direitos reservados. CNPJ: XX.XXX.XXX/0001-XX.</p>
+                <p>
+                    <span class="font-bold text-white">DISCLAIMER:</span> Os resultados podem variar de pessoa para pessoa. Este produto não substitui o acompanhamento médico e nutricional. As informações aqui contidas são para fins informativos.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript para o Acordeão (FAQ)
+        document.addEventListener('DOMContentLoaded', () => {
+            const faqToggles = document.querySelectorAll('.faq-toggle');
+
+            faqToggles.forEach(toggle => {
+                toggle.addEventListener('click', () => {
+                    const content = toggle.nextElementSibling;
+                    const icon = toggle.querySelector('.faq-icon');
+                    
+                    // Fecha todos os outros que estão abertos
+                    document.querySelectorAll('.faq-content').forEach(item => {
+                        if (item !== content && !item.classList.contains('hidden')) {
+                            item.classList.add('hidden');
+                            item.style.maxHeight = null;
+                            item.previousElementSibling.querySelector('.faq-icon').textContent = '+';
+                        }
+                    });
+
+                    // Abre ou fecha o item clicado
+                    if (content.classList.contains('hidden')) {
+                        content.classList.remove('hidden');
+                        icon.textContent = '-';
+                        // Adiciona altura para transição suave (embora hidden/remove hidden seja mais simples)
+                        content.style.maxHeight = content.scrollHeight + "px";
+                    } else {
+                        content.classList.add('hidden');
+                        icon.textContent = '+';
+                        content.style.maxHeight = null;
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
